@@ -36,7 +36,8 @@ the goblet.
 - Apply Smart Dimension to set the stem radius to 61.5 mm (diameter 123 mm)
 and base-to-neck height to 1564.43 mm.
 <img width="452" height="487" alt="Screenshot 2026-10-11 173044" src="https://github.com/user-attachments/assets/6688c1bf-0829-40d6-b7f4-e27245777024" />
-![image](https://user-images.githubusercontent.com/113594316/198826250-0e2f4985-18d7-4a07-8b1e-9c9fab11ea41.png)
+  
+
 ## Step3: Bowl Profile & Dimensioning
 - Select the 3-Point Arc tool and draw the outer curve of the bowl starting from
 the top of the stem.
